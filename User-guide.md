@@ -1,10 +1,26 @@
-## Pages on the app
-### Create an Account
+# Pages on the app
+## <div align="right">Landing</div>
+![](https://raw.githubusercontent.com/CGJL/spam/master/doc/spam-Landing.png)
+***
+
+## <div align="right">Create an Account</div>
 ![](https://raw.githubusercontent.com/CGJL/spam/master/doc/spam-Create-Account.png)
-### Login Page
+
+***
+ 
+## <div align="right">Login</div>
 ![](https://raw.githubusercontent.com/CGJL/spam/master/doc/spam-Login.png)
-### Add Password
+
+***
+
+## <div align="right">Add Password</div>
 ![](https://raw.githubusercontent.com/CGJL/spam/master/doc/spam-Add-Password.png)
-### Edit Password (sample)
+
+***
+
+## <div align="right">Edit Password (sample)</div>
 ![](https://raw.githubusercontent.com/CGJL/spam/master/doc/spam-Edit-Password.png)
-### View Passwords (sample)
+
+***
+
+## <div align="right">View Passwords (sample)</div>
