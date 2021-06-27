@@ -24,3 +24,4 @@
 ***
 
 ## <div align="right">View Passwords (sample)</div>
+![](https://raw.githubusercontent.com/CGJL/spam/master/doc/spam-View-Passwords.png)
