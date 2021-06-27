@@ -1,15 +1,22 @@
 ## Home
-This application allows you to keep track of your passwords in one place. You will be able to add and store your passwords, go back and view them, and update them as you need through your own user account that you create on spam.
+This application allows you to keep track of your passwords in one place. You will be able to add and store your passwords, go back and view them, and update them as you need through your own user account that you create on spam. Your user account's password will act as the master password to all the ones you choose to store on spam.
 
 ## About us 
-Creator:  
+### Developer team
 CGJL   
- 
-Developer team: 
+### Members
 * Christina Chen
 * Gabriel Undan
 * Jessica Ocampo
 * Luke McDonald
+
+## Development tools
+* HTML, CSS, and JavaScript
+* Meteor JS framework
+* MongoDB
+* React
+* Semantic UI
+* IntelliJ
 
 ## User guide
 ### Installing and running the app
