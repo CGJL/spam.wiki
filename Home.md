@@ -5,8 +5,11 @@ This application allows you to keep track of your passwords in one place. You wi
 * [User Guide](https://github.com/CGJL/spam/wiki/User-guide)
 * [Development Tools](https://github.com/CGJL/spam/wiki/Development-tools)
 * [Installation guide](https://github.com/CGJL/spam/wiki/Installation-guide)
+* [Releases](https://github.com/CGJL/spam/wiki#Releases)
 * [License and Disclaimer](https://github.com/CGJL/spam/wiki#license-and-disclaimer)
 * [Contact Us](https://github.com/CGJL/spam/wiki/Contact-Us)
 
+## Releases
+* [v1.0.0 Initial Production Ready Release](https://github.com/CGJL/spam/releases/tag/1.0.0)
 ## License and Disclaimer
 See [LICENSE](https://github.com/CGJL/spam/blob/master/LICENSE).
